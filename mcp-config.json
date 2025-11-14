@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "ai-tech-companion": {
+      "command": "python",
+      "args": [
+        "-m",
+        "mcp_server.server"
+      ],
+      "cwd": "/path/to/ai-tech-daily-companion",
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      },
+      "description": "AI Tech Daily Companion - News aggregation and AI tool recommendations",
+      "tools": [
+        "get_daily_news",
+        "update_news_now",
+        "recommend_ai_tools",
+        "list_previous_queries",
+        "get_news_categories",
+        "get_scheduler_status",
+        "get_trending_keywords",
+        "search_news"
+      ]
+    }
+  }
+}
